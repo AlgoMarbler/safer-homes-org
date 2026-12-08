@@ -10,8 +10,26 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <style>
+    .request-form-frame {
+      width: 100%;
+      overflow: hidden;
+      margin-top: 2.5rem;
+    }
+    .request-form-frame iframe {
+      display: block;
+      width: 100%;
+      max-width: 100%;
+      border: 0;
+      background: transparent;
+    }
+  </style>
+
   <script>
-    // Change this value to rename the initiative across the website.
+
+
+    // PROJECT NAME
+
     window.PROJECT_NAME = "Safer Homes for Autistic Children";
   </script>
   <script src="script.js" defer></script>
@@ -33,6 +51,7 @@
       <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
         <a href="#why">Why it matters</a>
         <a href="#approach">Our approach</a>
+        <a href="#request-support">Request support</a>
         <a href="#resources">Family resources</a>
         <a href="#research">Research</a>
         <a href="#involvement">Get involved</a>
@@ -44,14 +63,14 @@
     <section class="hero">
       <div class="container hero-layout">
         <div class="hero-copy">
-          <p class="overline">A community initiative in development</p>
-          <h1>A safer home,<br><em>shaped around</em><br>every child.</h1>
-          <p class="hero-intro">Every family deserves a home that works for their child. This initiative aims to help families identify practical safety concerns and explore improvements with the guidance of qualified professionals.</p>
+          <p class="overline">A not-for-profit initiative</p>
+          <h1>A safer home,<br><em>suited to</em><br>every child.</h1>
+          <p class="hero-intro">Every family deserves a home that works for their child. This initiative aims to help families identify practical safety concerns and explore affordable improvements.</p>
           <div class="hero-actions">
-            <a class="button" href="#approach">How the project could work</a>
-            <a class="underlined-link" href="#resources">Find family resources</a>
+            <a class="button" href="#approach">Our Mission</a>
+            <a class="underlined-link" href="#resources">Useful Resources</a>
           </div>
-          <p class="hero-caption">The child’s needs, the family’s knowledge and professional advice come first.</p>
+          <p class="hero-caption">The child’s needs, the family’s knowledge and professional guidance come first.</p>
         </div>
 
         <div class="hero-illustration" role="img" aria-label="A simple illustration of a family home with a garden">
@@ -71,7 +90,7 @@
             <path class="illustration-tree-line" d="M508 431v-50" />
             <path class="illustration-sun" d="M492 91a35 35 0 1 1-70 0 35 35 0 0 1 70 0Z" />
           </svg>
-          <p class="illustration-note">A home that can grow with a child.</p>
+          <p class="illustration-note">A home that grows for a child.</p>
         </div>
       </div>
     </section>
@@ -79,7 +98,7 @@
     <section class="principle-band">
       <div class="container principle-layout">
         <p class="overline">Our starting point</p>
-        <p class="principle-statement">Safety should make room for <em>independence, curiosity and everyday life</em> — not take them away.</p>
+        <p class="principle-statement">Safety should make room for <em>independence, curiosity and everyday life,</em> not take them away.</p>
       </div>
     </section>
 
@@ -90,7 +109,7 @@
             <p class="overline">Why it matters</p>
             <h2>Children grow.<br><em>Homes need to adapt.</em></h2>
           </div>
-          <p class="section-lead">A gate or fence that worked last year may not meet a child’s needs today. As children develop new skills and explore their surroundings, families may face new questions about safety at home.</p>
+          <p class="section-lead">A window that worked last year may not meet a child’s needs today. As children develop new skills and explore their surroundings, families may face new concerns about safety at home.</p>
         </div>
 
         <div class="why-content">
@@ -126,7 +145,7 @@
       <div class="container">
         <div class="section-intro approach-intro">
           <div>
-            <p class="overline">A proposed process</p>
+            <p class="overline">Our Process</p>
             <h2>From listening<br><em>to practical help.</em></h2>
           </div>
           <p class="section-lead">The project would work alongside families, not make decisions for them. Any recommendations or building work would be handled by appropriately qualified professionals.</p>
@@ -163,23 +182,24 @@
       </div>
     </section>
 
-    <section class="section improvements-section">
+<!--     <section class="section improvements-section">
       <div class="container improvements-layout">
         <div class="improvements-copy">
           <p class="overline">Possible areas of support</p>
           <h2>Practical changes,<br><em>chosen with care.</em></h2>
           <p>A home review would not produce a standard checklist of fixes. It would help the family and qualified professionals consider which changes, if any, make sense for that child and household.</p>
         </div>
-        <div class="improvements-list" aria-label="Examples of possible home improvements">
+         <div class="improvements-list" aria-label="Examples of possible home improvements">
           <p>Door and gate arrangements</p>
           <p>Window safety measures</p>
           <p>Appropriate alarms or alerts</p>
           <p>Fencing and outdoor areas</p>
           <p>Other professionally approved modifications</p>
           <p class="list-footnote">Examples only. Suitability, consent, compliance and installation must be considered by the appropriate professionals.</p>
-        </div>
+        </div> -->
       </div>
-    </section>
+    </section> -->
+
 
     <section class="section resources-section" id="resources">
       <div class="container">
@@ -303,6 +323,34 @@
         </div>
       </div>
     </section>
+    <section class="section request-section" id="request-support">
+      <div class="container">
+        <div class="section-intro">
+          <div>
+            <p class="overline">Family support enquiry</p>
+            <h2>Tell us how<br><em>we can listen.</em></h2>
+          </div>
+          <p class="section-lead">If your family would like to share a home-safety concern regarding window safety, please complete the enquiry form below. The information you provide will help us understand families’ needs as we develop this initiative.</p>
+        </div>
+
+        <p class="caution-note">Please avoid including highly sensitive medical information or unnecessary personal details.</p>
+
+        <div class="request-form-frame">
+          <iframe
+            src="https://docs.google.com/forms/d/e/1FAIpQLSeoF04KX8v8vcxh6DqjjPEAYTxFoD9hBuMsf0hGgYyergfKXg/viewform?embedded=true"
+            title="Request Support — Safer Homes for Autistic Children"
+            width="100%"
+            height="2913"
+            frameborder="0"
+            marginheight="0"
+            marginwidth="0"
+            loading="lazy">
+            Loading…
+          </iframe>
+        </div>
+      </div>
+    </section>
+\n
   </main>
 
   <footer class="site-footer">
@@ -315,7 +363,7 @@
     </div>
     <div class="container footer-bottom">
       <span>© <span id="current-year"></span> <span data-project-name>Safer Homes for Autistic Children</span></span>
-      <p>An independent initiative in development. Not a government service or a substitute for professional advice.</p>
+      <p>An independent initiative in development. Complementary professional advice is advised and this should not be a substitute.</p>
     </div>
   </footer>
 </body>
