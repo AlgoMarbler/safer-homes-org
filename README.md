@@ -19,3 +19,14 @@ Open `index.html` in a modern browser. The site uses local image assets in `asse
 The website describes a proposed initiative and does not claim that home visits, assessments, building work or funding are currently available. The new illustrated examples are presented as ideas rather than recommendations for every child.
 
 The page includes a dedicated project-description section outlining the proposed home-safety support model and its current development status.
+
+
+## Risky and safer example photos
+
+The home-safety examples section shows each pair as “Risky setup” and “Safer setup”. Add these optional files to `assets/`:
+
+- `before_1.jpg` and `after_1.png`
+- `before_2.jpg` and `after_2.png`
+- `before_3.jpg` and `after_3.jpg`
+
+The page displays tidy placeholders until those images are added.
