@@ -3,12 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f6f5ef">
-  <meta name="description" content="A community initiative in development exploring practical, professionally guided home-safety support for families of autistic children in Aotearoa New Zealand.">
-  <title>Safer Homes for Autistic Children</title>
+  <meta name="theme-color" content="#f5f8f1">
+  <meta name="description" content="Koru Homes — Safer Homes for Autistic Children. Practical, family-centred home-safety ideas and support for whānau across Aotearoa New Zealand.">
+  <title>Koru Homes | Safer Homes for Autistic Children</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/koru-homes-icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
   <style>
     .request-form-frame {
@@ -28,27 +29,49 @@
   <script>
 
 
-    // PROJECT NAME
-
-    window.PROJECT_NAME = "Safer Homes for Autistic Children";
+    // KORU HOMES BRAND
+    window.PROJECT_NAME = "Koru Homes";
+    window.PROJECT_MOTTO = "Safer Homes for Autistic Children";
   </script>
   <script src="script.js" defer></script>
 </head>
 <body id="page-top">
   <a class="skip-link" href="#main">Quick navigate</a>
 
+  <section class="brand-banner" aria-label="Koru Homes — Safer Homes for Autistic Children">
+    <img class="brand-banner-art" src="assets/koru-homes-banner.png" alt="A green koru-inspired house, native fern fronds, a small kiwi and yellow kōwhai flowers across rolling green hills" width="2172" height="724" fetchpriority="high">
+    <div class="brand-banner-copy">
+      <h1>Koru Homes</h1>
+      <p>Safer Homes for Autistic Children</p>
+    </div>
+  </section>
+
   <header class="site-header" id="top">
     <div class="container header-inner">
+      <a class="brand" href="#page-top" aria-label="Koru Homes — home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" role="img" focusable="false">
+            <path class="brand-house" d="M7 29.5 31.5 8 57 29.5v25H7z"/>
+            <path class="brand-koru" d="M17 48c1-10 8-16 17-16 8 0 12-5 10-10-2-5-9-6-12-2-2 3-1 6 2 7"/>
+            <path class="brand-leaf" d="M17 48c-3-5-7-7-10-7m12 2c-1-5 1-9 5-12m-6 18c-5-1-8 0-11 4"/>
+            <rect class="brand-window" x="38" y="18" width="5" height="5" rx="1"/>
+            <rect class="brand-window" x="45" y="18" width="5" height="5" rx="1"/>
+            <rect class="brand-window" x="38" y="25" width="5" height="5" rx="1"/>
+            <rect class="brand-window" x="45" y="25" width="5" height="5" rx="1"/>
+          </svg>
+        </span>
+        <span class="brand-copy">
+          <strong class="brand-name" data-project-name>Koru Homes</strong>
+          <span class="brand-motto">Safer Homes for Autistic Children</span>
+        </span>
+      </a>
 
-      <div class="header-tools" style="justify-content: center;">
+      <div class="header-tools">
         <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
-          <a href="#project">The project</a>
-          <a href="#collective">Our community</a>
-          <a href="#why">Why it matters</a>
-          <a href="#home-safety-risks">Home safety risks</a>
+          <a href="#project">About</a>
+          <a href="#home-safety-risks">Safety examples</a>
           <a href="#approach">Our approach</a>
-          <a href="#request-support">Request support</a>
-          <a href="#resources">Family resources</a>
+          <a href="#resources">Resources</a>
           <a href="#research">Research</a>
         </nav>
 
@@ -64,12 +87,6 @@
       </div>
     </div>
   </header>
-
-  <section class="initiative-banner" aria-label="Initiative name">
-    <div class="container">
-      <h2 class="initiative-name">Safer Homes for Autistic Children</h2>
-    </div>
-  </section>
 
   <main id="main">
     <section class="hero">
@@ -436,7 +453,7 @@
         <div class="request-form-frame" id="support-form">
           <iframe
             src="https://docs.google.com/forms/d/e/1FAIpQLSeoF04KX8v8vcxh6DqjjPEAYTxFoD9hBuMsf0hGgYyergfKXg/viewform?embedded=true"
-            title="Request Support — Safer Homes for Autistic Children"
+            title="Koru Homes — Request support"
             width="100%"
             height="2913"
             frameborder="0"
@@ -561,13 +578,14 @@
   <footer class="site-footer">
     <div class="container footer-main">
       <div>
-        <a class="footer-brand" href="#top" data-project-name>Safer Homes for Autistic Children</a>
+        <a class="footer-brand" href="#top" data-project-name>Koru Homes</a>
+        <p class="footer-motto">Safer Homes for Autistic Children</p>
         <p class="footer-location"><img src="assets/silver-fern.webp" alt="" aria-hidden="true"> Aotearoa New Zealand</p>
       </div>
       <a class="footer-top-link" href="#page-top">Back to top</a>
     </div>
     <div class="container footer-bottom">
-      <span>© <span id="current-year"></span> <span data-project-name>Safer Homes for Autistic Children</span></span>
+      <span>© <span id="current-year"></span> <span data-project-name>Koru Homes</span></span>
       <p>An independent initiative in development. This website is for information and is not a substitute for advice from qualified health, disability or building professionals.</p>
     </div>
   </footer>
